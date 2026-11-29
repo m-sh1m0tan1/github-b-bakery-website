@@ -17,28 +17,35 @@ h1, h2, h3{
 
 .top-page *,
 .top-page *::before,
-.top-page *::after{
+.top-page *::after,
+.access-page *,
+.access-page *::before,
+.access-page *::after{
     box-sizing:border-box;
 }
 
-.top-page{
+.top-page,
+.access-page{
     margin:0;
     background-color:var(--color-base);
     color:var(--color-text);
     line-height:1.8;
 }
 
-.top-page img{
+.top-page img,
+.access-page img{
     max-width:100%;
     display:block;
 }
 
-.top-page a{
+.top-page a,
+.access-page a{
     color:inherit;
 }
 
 /* ヘッダー */
-.top-page header{
+.top-page header,
+.access-page header{
     position:sticky;
     top:0;
     z-index:100;
@@ -52,32 +59,38 @@ h1, h2, h3{
     box-shadow:0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-.top-page header h1{
+.top-page header h1,
+.access-page header h1{
     margin:0;
     font-size:1.6rem;
     color:var(--color-main);
 }
 
 .top-page header nav,
-.top-page header nav ul{
+.top-page header nav ul,
+.access-page header nav,
+.access-page header nav ul{
     display:flex;
     flex-wrap:wrap;
     gap:4px 24px;
 }
 
-.top-page header nav ul{
+.top-page header nav ul,
+.access-page header nav ul{
     margin:0;
     padding:0;
     list-style:none;
 }
 
-.top-page header nav a{
+.top-page header nav a,
+.access-page header nav a{
     text-decoration:none;
     white-space:nowrap;
     transition:color 0.3s;
 }
 
-.top-page header nav a:hover{
+.top-page header nav a:hover,
+.access-page header nav a:hover{
     color:var(--color-accent);
 }
 
@@ -270,23 +283,27 @@ h1, h2, h3{
 }
 
 /* フッター */
-.top-page footer{
+.top-page footer,
+.access-page footer{
     padding:40px 20px 24px;
     background-color:var(--color-main);
     color:#fff;
     text-align:center;
 }
 
-.top-page footer p{
+.top-page footer p,
+.access-page footer p{
     margin:0;
 }
 
-.top-page footer p:first-child{
+.top-page footer p:first-child,
+.access-page footer p:first-child{
     margin-bottom:16px;
     font-family:"Klee One", serif;
     font-size:1.4rem;
 }
 
-.top-page footer small{
+.top-page footer small,
+.access-page footer small{
     opacity:0.8;
 }
