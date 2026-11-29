@@ -250,11 +250,13 @@ h1, h2, h3{
     max-width:800px;
 }
 
-.top-page .store-information address{
+.top-page .store-information address,
+.access-page .store-information address{
     font-style:normal; /* addressタグの斜体を解除 */
 }
 
-.top-page .store-information dl{
+.top-page .store-information dl,
+.access-page .store-information dl{
     display:grid;
     grid-template-columns:120px 1fr;
     margin:0;
@@ -265,21 +267,49 @@ h1, h2, h3{
 }
 
 .top-page .store-information dt,
-.top-page .store-information dd{
+.top-page .store-information dd,
+.access-page .store-information dt,
+.access-page .store-information dd{
     margin:0;
     padding:16px 24px;
     border-bottom:1px solid #eee5d6;
 }
 
-.top-page .store-information dt{
+.top-page .store-information dt,
+.access-page .store-information dt{
     font-weight:bold;
     color:var(--color-main);
     background-color:var(--color-light);
 }
 
 .top-page .store-information dt:last-of-type,
-.top-page .store-information dd:last-of-type{
+.top-page .store-information dd:last-of-type,
+.access-page .store-information dt:last-of-type,
+.access-page .store-information dd:last-of-type{
     border-bottom:none;
+}
+
+/* アクセスページのセクション共通 */
+.access-page .store-information{
+    max-width:800px;
+    margin:0 auto;
+    padding:72px 20px;
+}
+
+.access-page .store-information h2{
+    margin:0 0 40px;
+    text-align:center;
+    font-size:2rem;
+    color:var(--color-main);
+}
+
+/* アクセスページの店舗情報 */
+.access-page .store-information img{
+    width:100%;
+    aspect-ratio:16 / 9;
+    object-fit:cover;
+    margin-bottom:32px;
+    border-radius:16px;
 }
 
 /* フッター */
