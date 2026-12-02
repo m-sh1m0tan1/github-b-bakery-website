@@ -370,12 +370,17 @@ h1, h2, h3{
 }
 
 .history-story {
+    margin: 55px 0 0;
     text-align: center;
+    color: #757575;
 }
 
 .history-title {
     text-align: center;
-    margin-bottom:70px;
+    margin-bottom:50px;
+    line-height: 1;
+    letter-spacing: 0.1rem;
+    color: #5b7a4a;
 }
 
 .history-text {
@@ -396,4 +401,9 @@ h1, h2, h3{
     min-height: 0;
     object-fit: cover;
     display: block;
+}
+.history-footer {
+    margin-top: 70px;
+    text-align: center;
+    padding-bottom: 40px;
 }
