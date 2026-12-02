@@ -336,6 +336,17 @@ h1, h2, h3{
     color:var(--color-main);
 }
 
+/* 人気ランキングページの写真 */
+.ranking img {
+  display: block;
+  width: 100%;          
+  max-width: 600px;     
+  height: auto;         
+  aspect-ratio: 16 / 9; 
+  object-fit: cover;    
+  border-radius: 8px;   
+}
+
 /* フッター */
 .site-footer{
     padding:40px 20px 24px;
