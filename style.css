@@ -336,6 +336,7 @@ h1, h2, h3{
     color:var(--color-main);
 }
 
+/* 人気ランキングページの写真 */
 .ranking img {
   display: block;
   width: 100%;          
