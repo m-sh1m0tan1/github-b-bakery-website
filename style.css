@@ -347,6 +347,52 @@ h1, h2, h3{
   border-radius: 8px;   
 }
 
+.rank-card-top {
+  background-color: #fedca8;
+  border: 1px solid #eadfd0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(90, 62, 35, 0.06);
+}
+
+.rank-card {
+  background-color: #ffeacb;
+  border: 1px solid #eadfd0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(90, 62, 35, 0.06);
+}
+
+.rank-title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.35rem;
+  color: #4a2e1b;
+}
+
+.rank-body {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.rank-img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.rank-desc {
+  margin: 0;
+  line-height: 1.75;
+  color: #3a322c;
+}
+
 /* フッター */
 .site-footer{
     padding:40px 20px 24px;
