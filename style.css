@@ -464,3 +464,8 @@ h1, h2, h3{
     text-align: center;
     padding-bottom: 40px;
 }
+.today-page img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
