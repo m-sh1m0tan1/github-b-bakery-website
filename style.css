@@ -469,6 +469,16 @@ h1, h2, h3{
     object-fit: cover;
     display: block;
 }
+.history-button-title {
+    text-align: center;
+    margin-top: 100px
+}
+.history-button {
+    justify-content: center;
+    margin-top: 60px;
+    gap: 40px;
+    display: flex;
+}
 .history-footer {
     margin-top: 70px;
     text-align: center;
