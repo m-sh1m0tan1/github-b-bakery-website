@@ -479,3 +479,7 @@ h1, h2, h3{
     max-width: 100%;
     height: auto;
 }
+.today-page {
+    background-color: #f3e5d0;
+    padding: 20px;
+}
