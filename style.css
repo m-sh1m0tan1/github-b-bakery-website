@@ -335,7 +335,7 @@ h1, h2, h3{
     background-color:var(--color-light);
     color:var(--color-main);
 }
-
+/* ----------------人気ランキングページ---------------- */
 /* 人気ランキングページの写真 */
 .ranking img {
   display: block;
@@ -345,6 +345,14 @@ h1, h2, h3{
   aspect-ratio: 16 / 9; 
   object-fit: cover;    
   border-radius: 8px;   
+}
+
+.ranking {
+    background-color: #fff3e3;
+}
+
+.ranking h1{
+    text-align: center;
 }
 
 .rank-card-top {
@@ -392,7 +400,7 @@ h1, h2, h3{
   line-height: 1.75;
   color: #3a322c;
 }
-
+/* ------------------------------------------ */
 /* フッター */
 .site-footer{
     padding:40px 20px 24px;
