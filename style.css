@@ -348,15 +348,17 @@ h1, h2, h3{
 }
 
 .ranking {
-    background-color: #fff3e3;
+    background-color: var(--color-base);
+    color: var(--color-text);
 }
 
-.ranking h1{
+.ranking-h1{
     text-align: center;
+    color: var(--color-main);
 }
 
 .rank-card-top {
-  background-color: #fedca8;
+  background-color: #eefcd3;
   border: 1px solid #eadfd0;
   border-radius: 12px;
   padding: 20px;
@@ -365,7 +367,7 @@ h1, h2, h3{
 }
 
 .rank-card {
-  background-color: #ffeacb;
+  background-color: var(--color-light);
   border: 1px solid #eadfd0;
   border-radius: 12px;
   padding: 20px;
@@ -377,7 +379,7 @@ h1, h2, h3{
   margin-top: 0;
   margin-bottom: 12px;
   font-size: 1.35rem;
-  color: #4a2e1b;
+  color: var(--color-text);
 }
 
 .rank-body {
@@ -398,7 +400,7 @@ h1, h2, h3{
 .rank-desc {
   margin: 0;
   line-height: 1.75;
-  color: #3a322c;
+  color: var(--color-text);
 }
 /* ------------------------------------------ */
 /* フッター */
